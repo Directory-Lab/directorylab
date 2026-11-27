@@ -71,18 +71,18 @@ Each kit uses the stack that suited the job. Local Lab and Launch Lab are Python
 
 A new install opens on a setup wizard. The admin account, the niche, the brand colour and the prices go in through the browser, and at the end of it the site is running. Nothing is edited in code. The wizard shows once, on a new install; after that the kit is run from its admin.
 
-**Local Lab** asks for the directory and the admin account, then lands on the dashboard. Two steps.
+**Local Lab** asks for the directory and the admin account, then lands on the admin. Two steps.
 
 <table>
   <tr>
     <td width="33%"><img src="docs/screenshots/local-lab/setup-wizard.webp" alt="Step one of the Local Lab setup wizard: the site name, industry and country"></td>
     <td width="33%"><img src="docs/screenshots/local-lab/setup-wizard-account.webp" alt="Step two of the Local Lab setup wizard: the admin username, email and password"></td>
-    <td width="33%"><img src="docs/screenshots/local-lab/admin-quick-actions.webp" alt="The admin dashboard after setup, with the Quick Actions menu grouped into Content, Revenue and System"></td>
+    <td width="33%"><img src="docs/screenshots/local-lab/admin-dashboard.webp" alt="The Local Lab admin Overview page: tiles for 64 listings, 22 verified, 13 users, 162 reviews with 4 awaiting approval and revenue of 242.97 dollars, above a Growth chart of new listings per day over the last 30 days, with Add listing and Settings buttons at the top"></td>
   </tr>
   <tr>
     <td>The setup wizard, shown once on a new install.</td>
     <td>The second step makes the admin account.</td>
-    <td>Quick Actions on the dashboard is the menu for every admin screen.</td>
+    <td>Then the admin, with a side menu to every screen.</td>
   </tr>
 </table>
 
@@ -148,21 +148,22 @@ A new install opens on a setup wizard. The admin account, the niche, the brand c
 
 ![Local Lab: the two-step setup wizard, the Greenkeep directory it produced, the CSV import result, the featured listings and leads screens in the admin, and a city page](docs/gifs/local-lab.gif)
 
-Four ways to charge, already built:
+Five ways to charge, already built:
 
 - **Lead marketplace.** Customers request quotes for free. Businesses pay monthly per city to receive them, with a limited number of places per city.
 - **Homepage featured listings.** One-off or monthly, with limited slots, paid through Stripe and expired automatically.
 - **City and category sponsorship.** Businesses pay to appear at the top of their own city or category page.
+- **Listing plans.** Free, a paid plan and a top plan on each listing, monthly or yearly through Stripe.
 - **Ad slots.** AdSense placements built into the layouts, so income can start from the first visitor.
 
 <table>
   <tr>
     <td width="50%"><img src="docs/screenshots/local-lab/public-home.webp" alt="The home page of a Local Lab directory called Greenkeep: a search bar over a banner reading Find the Best Lawn Care Services, with category tiles below"></td>
-    <td width="50%"><img src="docs/screenshots/local-lab/admin-dashboard.webp" alt="The Local Lab admin dashboard: a growth chart of new users and listings over 30 days, with totals for users, quote requests, sales revenue, listings and reviews"></td>
+    <td width="50%"><img src="docs/screenshots/local-lab/admin-dashboard.webp" alt="The Local Lab admin Overview page: tiles for 64 listings, 22 verified, 13 users, 162 reviews with 4 awaiting approval and revenue of 242.97 dollars, above a Growth chart of new listings per day over the last 30 days, with Add listing and Settings buttons at the top"></td>
   </tr>
   <tr>
     <td>The home page of a directory built with Local Lab.</td>
-    <td>The admin dashboard.</td>
+    <td>The admin opens on Overview, with a side menu to every screen.</td>
   </tr>
 </table>
 
@@ -178,7 +179,7 @@ Built with it: [mobiledetailing.io](https://mobiledetailing.io) · [usalocksmith
 
 ![Job Lab: the setup wizard from niche pack to ready, the Fernwork board it produced, the monetisation and newsletter screens in the admin, and a skill page](docs/gifs/job-lab.gif)
 
-Four ways to charge, already built:
+Five ways to charge, already built:
 
 - **Featured jobs and credit bundles.** Employers feature a listing for a fixed period, one-off or as a bundle of credits, through Stripe.
 - **Employer plans.** Recurring plans with prices set in the admin and synced to Stripe.
@@ -208,7 +209,7 @@ Built with it: [devremotely.com](https://devremotely.com) · [skillfinder.io](ht
 
 ![Launch Lab: the setup wizard from account to finish, the Soloweek launch site it produced, the prices and this week's launches in the admin, and a listing page](docs/gifs/launch-lab.gif)
 
-Four ways to charge, already built:
+Five ways to charge, already built:
 
 - **Skip the queue.** Makers pay to launch in the week they want instead of waiting for a free place.
 - **Featured listings.** A limited number of featured positions, sold for a fixed period.
