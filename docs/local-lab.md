@@ -127,8 +127,12 @@ Every guide was written from the code and checked on a fresh copy of each releas
 [Install](https://directorylab.io/docs/local-lab/install) ·
 [Admin tour](https://directorylab.io/docs/local-lab/admin-tour) ·
 [Make it your niche](https://directorylab.io/docs/local-lab/make-it-your-niche) ·
+[The owner's side](https://directorylab.io/docs/local-lab/the-owner-side)
+
+**Design your site**
 [Customize and themes](https://directorylab.io/docs/local-lab/customize-and-themes) ·
-[Pages](https://directorylab.io/docs/local-lab/pages)
+[Pages](https://directorylab.io/docs/local-lab/pages) ·
+[Homepage and footer](https://directorylab.io/docs/local-lab/homepage-and-footer)
 
 **Fill the directory**
 [The data pipeline](https://directorylab.io/docs/local-lab/data-pipeline) ·
@@ -158,6 +162,9 @@ Every guide was written from the code and checked on a fresh copy of each releas
 
 **Go live**
 [Deploy](https://directorylab.io/docs/local-lab/deploy) ·
+[On Hetzner](https://directorylab.io/docs/local-lab/host-on-hetzner) ·
+[On DigitalOcean](https://directorylab.io/docs/local-lab/host-on-digitalocean) ·
+[On PythonAnywhere](https://directorylab.io/docs/local-lab/host-on-pythonanywhere) ·
 [Domains and HTTPS](https://directorylab.io/docs/local-lab/domains-and-https) ·
 [Backups and PostgreSQL](https://directorylab.io/docs/local-lab/backups-and-postgresql)
 
@@ -166,6 +173,12 @@ Every guide was written from the code and checked on a fresh copy of each releas
 [Health check and demo mode](https://directorylab.io/docs/local-lab/health-and-demo-mode) ·
 [Spam protection](https://directorylab.io/docs/local-lab/spam-protection) ·
 [Troubleshooting](https://directorylab.io/docs/local-lab/troubleshooting)
+
+**Reference**
+[Settings reference](https://directorylab.io/docs/local-lab/settings-reference) ·
+[Glossary](https://directorylab.io/docs/local-lab/glossary) ·
+[Upgrading from 1.x](https://directorylab.io/docs/local-lab/upgrading-from-1x) ·
+[Changelog](https://directorylab.io/docs/local-lab/changelog)
 
 ## Built with it
 
