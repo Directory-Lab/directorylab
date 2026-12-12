@@ -29,6 +29,18 @@ DirectoryLab is three production codebases for niche sites: local directories, j
 
 The kits are sold at [directorylab.io](https://directorylab.io). This page is the tour. The [docs](https://directorylab.io/docs) are free to read, and every guide there was written from the code and checked on a fresh copy of each release.
 
+<p align="center">
+  <a href="https://directorylab.io"><img src="docs/posters/cover.jpg" width="100%" alt="Poster: Build a niche site this weekend. The DirectoryLab home page on a laptop and a phone: three production kits, full source code"></a>
+</p>
+
+<table>
+  <tr>
+    <td width="33%"><img src="docs/posters/local-lab.jpg" alt="Poster for Local Lab: A directory for any trade, any country, shown with the gutter cleaning and locksmith directories built on it"></td>
+    <td width="33%"><img src="docs/posters/job-lab.jpg" alt="Poster for Job Lab: A job board that fills itself, shown with DevRemotely, the job board it runs"></td>
+    <td width="33%"><img src="docs/posters/launch-lab.jpg" alt="Poster for Launch Lab: A weekly launch platform, for any niche, shown with AgentWeek"></td>
+  </tr>
+</table>
+
 ## Three kits. One playbook.
 
 <table>
